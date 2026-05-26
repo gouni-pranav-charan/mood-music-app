@@ -1,0 +1,134 @@
+.loading-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.loading-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+}
+
+.loading-orb {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.orb-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  animation: spin linear infinite;
+}
+
+.orb-ring-1 {
+  inset: 0;
+  border-top-color: var(--accent);
+  border-right-color: rgba(200, 240, 100, 0.2);
+  animation-duration: 2s;
+}
+
+.orb-ring-2 {
+  inset: 12px;
+  border-right-color: #64c8f0;
+  border-bottom-color: rgba(100, 200, 240, 0.2);
+  animation-duration: 3s;
+  animation-direction: reverse;
+}
+
+.orb-ring-3 {
+  inset: 24px;
+  border-bottom-color: #f064c8;
+  border-left-color: rgba(240, 100, 200, 0.2);
+  animation-duration: 4s;
+}
+
+.orb-core {
+  position: relative;
+  z-index: 1;
+  font-size: 2rem;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.loading-text-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+.loading-quote {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  font-style: italic;
+  line-height: 1.6;
+  padding: 1rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  border-left: 3px solid var(--accent);
+}
+
+.loading-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  text-align: left;
+}
+
+.loading-step {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius);
+  transition: all 0.4s ease;
+  opacity: 0.3;
+}
+
+.loading-step.active {
+  opacity: 1;
+}
+
+.loading-step.current {
+  background: var(--accent-dim);
+  border: 1px solid rgba(200, 240, 100, 0.15);
+}
+
+.step-icon {
+  font-size: 1rem;
+  color: var(--accent);
+  width: 1.25rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.step-label {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.loading-step.current .step-label {
+  color: var(--accent);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.step-check {
+  color: var(--accent);
+  font-size: 0.8rem;
+  margin-left: auto;
+}

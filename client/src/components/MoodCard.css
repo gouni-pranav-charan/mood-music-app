@@ -1,0 +1,128 @@
+.mood-card {
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.mood-colors {
+  display: flex;
+  gap: 0.4rem;
+  height: 6px;
+}
+
+.color-swatch {
+  flex: 1;
+  border-radius: 100px;
+  transition: transform 0.2s ease;
+}
+
+.color-swatch:hover { transform: scaleY(2); }
+
+.mood-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.mood-label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--text-muted);
+}
+
+.mood-name {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  text-transform: capitalize;
+  background: linear-gradient(135deg, var(--accent) 0%, #64c8f0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.mood-description {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.mood-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.metric {
+  display: grid;
+  grid-template-columns: 80px 1fr 40px;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.metric-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.metric-bar {
+  height: 4px;
+  background: var(--surface-hover);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.metric-fill {
+  height: 100%;
+  border-radius: 100px;
+  transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: waveIn 1s ease forwards;
+  transform-origin: left;
+}
+
+.energy-fill { background: linear-gradient(90deg, var(--accent), #64f0d4); }
+.valence-fill { background: linear-gradient(90deg, #64c8f0, #a78bfa); }
+
+.metric-value {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  text-align: right;
+}
+
+.mood-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 100px;
+  letter-spacing: 0.04em;
+}
+
+.genre-tag {
+  background: var(--accent-dim);
+  color: var(--accent);
+  border: 1px solid rgba(200, 240, 100, 0.2);
+  text-transform: capitalize;
+}
+
+.keyword-tag {
+  background: var(--surface);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
